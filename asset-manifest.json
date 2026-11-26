@@ -1,12 +1,12 @@
 {
   "files": {
-    "main.js": "/baekan-app/static/js/main.18c07641.js",
+    "main.js": "/baekan-app/static/js/main.c547c670.js",
     "static/js/475.3fa4067e.chunk.js": "/baekan-app/static/js/475.3fa4067e.chunk.js",
     "index.html": "/baekan-app/index.html",
-    "main.18c07641.js.map": "/baekan-app/static/js/main.18c07641.js.map",
+    "main.c547c670.js.map": "/baekan-app/static/js/main.c547c670.js.map",
     "475.3fa4067e.chunk.js.map": "/baekan-app/static/js/475.3fa4067e.chunk.js.map"
   },
   "entrypoints": [
-    "static/js/main.18c07641.js"
+    "static/js/main.c547c670.js"
   ]
 }
